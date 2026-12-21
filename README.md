@@ -59,12 +59,11 @@
 
 ### 📦 Earlier Open Source
 
-| Project | Stars | Stack | Description |
-| --- | :---: | --- | --- |
-| [**parcel-typescript-react-boilerplate**](https://github.com/catwenlabs/parcel-typescript-react-boilerplate) | ⭐ 35 | `TypeScript` | React + Parcel + MobX + Ant Design starter boilerplate |
-| [**react-admin-generator**](https://github.com/catwenlabs/react-admin-generator) | ⭐ 7 | `TypeScript` | Declarative CRUD code generator for React admin apps |
-| [**cqrs-lite**](https://github.com/catwenlabs/cqrs-lite) | ⭐ 1 | `TypeScript` | Lightweight CQRS infrastructure for Node.js |
-| [**monitor**](https://github.com/catwenlabs/monitor) | ⭐ 1 | `Docker` | One-stop monitoring stack with Traefik, Prometheus & Grafana |
+| Project | Status | Stars | Stack | Description |
+| --- | :---: | :---: | --- | --- |
+| [**parcel-typescript-react-boilerplate**](https://github.com/catwenlabs/parcel-typescript-react-boilerplate) | `Archived` | ⭐ 35 | `TypeScript` | React + Parcel + MobX + Ant Design starter boilerplate |
+| [**react-admin-generator**](https://github.com/catwenlabs/react-admin-generator) | `Archived` | ⭐ 7 | `TypeScript` | Declarative CRUD code generator for React admin apps |
+| [**cqrs-lite**](https://github.com/catwenlabs/cqrs-lite) | `Public` | ⭐ 1 | `TypeScript` | Lightweight CQRS infrastructure for Node.js (RabbitMQ + MongoDB) |
 
 ---
 
