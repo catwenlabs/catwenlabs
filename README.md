@@ -48,7 +48,7 @@
       <code>Python</code> <code>Decimal Ledger</code> <code>Docker</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/catwenlabs/pulse"><strong>⚡ Pulse</strong></a><br />
+      <a href="https://github.com/catwenlabs/Pulse"><strong>⚡ Pulse</strong></a><br />
       <sub>自托管信息聚合中心，将 RSS、API、网页、Webhook 与本地文件汇聚为统一的可搜索阅读流。</sub><br /><br />
       <code>Go</code> <code>React</code> <code>Self-Hosted</code>
     </td>
@@ -63,7 +63,7 @@
 | --- | :---: | :---: | --- | --- |
 | [**parcel-typescript-react-boilerplate**](https://github.com/catwenlabs/parcel-typescript-react-boilerplate) | `Archived` | ⭐ 35 | `TypeScript` | React + Parcel + MobX + Ant Design starter boilerplate |
 | [**react-admin-generator**](https://github.com/catwenlabs/react-admin-generator) | `Archived` | ⭐ 7 | `TypeScript` | Declarative CRUD code generator for React admin apps |
-| [**cqrs-lite**](https://github.com/catwenlabs/cqrs-lite) | `Public` | ⭐ 1 | `TypeScript` | Lightweight CQRS infrastructure for Node.js (RabbitMQ + MongoDB) |
+| [**CQRSLite**](https://github.com/catwenlabs/CQRSLite) | `Public` | ⭐ 1 | `TypeScript` | Lightweight CQRS infrastructure for Node.js (RabbitMQ + MongoDB) |
 
 ---
 
