@@ -1,0 +1,104 @@
+<svg width="860" height="210" viewBox="0 0 860 210" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="catwenlabs profile banner">
+  <defs>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="860" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
+    </linearGradient>
+    <linearGradient id="accent-bar" x1="0" y1="0" x2="860" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="45%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#9333EA"/>
+    </linearGradient>
+    <radialGradient id="glow-left" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(140 30) rotate(35) scale(300 180)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-right" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(730 180) rotate(-20) scale(280 170)">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#64748B" fill-opacity="0.16"/>
+    </pattern>
+    <clipPath id="card-clip">
+      <rect x="1" y="1" width="858" height="208" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .eyebrow {
+      font: 600 11px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      letter-spacing: 0.16em;
+      fill: #0284C7;
+    }
+    .title {
+      font: 700 36px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      fill: #0F172A;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      font: 400 15px -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", sans-serif;
+      fill: #475569;
+    }
+    .pill-text {
+      font: 500 11.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      fill: #334155;
+    }
+    .status-text {
+      font: 500 11px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      fill: #15803D;
+    }
+    .pulse-dot {
+      animation: pulse 2.4s ease-in-out infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+  </style>
+
+  <g clip-path="url(#card-clip)">
+    <rect x="0" y="0" width="860" height="210" fill="url(#bg-grad)"/>
+    <rect x="0" y="0" width="860" height="210" fill="url(#dot-grid)"/>
+    <rect x="0" y="0" width="860" height="210" fill="url(#glow-left)"/>
+    <rect x="0" y="0" width="860" height="210" fill="url(#glow-right)"/>
+    <rect x="0" y="0" width="860" height="3" fill="url(#accent-bar)"/>
+
+    <!-- Subtle decorative geometric nodes on right -->
+    <g opacity="0.22" stroke="#4F46E5" stroke-width="1">
+      <circle cx="745" cy="72" r="36" fill="none"/>
+      <circle cx="745" cy="72" r="62" fill="none" stroke-dasharray="4 6"/>
+      <line x1="695" y1="120" x2="795" y2="24"/>
+      <circle cx="745" cy="72" r="4" fill="#0284C7" stroke="none"/>
+      <circle cx="781" cy="72" r="3" fill="#9333EA" stroke="none"/>
+      <circle cx="718" cy="100" r="2.5" fill="#0284C7" stroke="none"/>
+    </g>
+
+    <!-- Top eyebrow + status badge -->
+    <text x="44" y="48" class="eyebrow">CATWENLABS // PERSONAL LAB</text>
+    <g transform="translate(658, 32)">
+      <rect x="0" y="0" width="158" height="24" rx="12" fill="#DCFCE7" stroke="#86EFAC"/>
+      <circle cx="14" cy="12" r="3.5" fill="#16A34A" class="pulse-dot"/>
+      <text x="25" y="15.5" class="status-text">building in public</text>
+    </g>
+
+    <!-- Main headline -->
+    <text x="44" y="96" class="title">Hi, I'm catwen</text>
+    <text x="44" y="128" class="subtitle">探索者 · 建造者 · Full-Stack &amp; Self-Hosted AI Tools</text>
+
+    <!-- Bottom pills -->
+    <g transform="translate(44, 154)">
+      <rect x="0" y="0" width="142" height="28" rx="7" fill="#FFFFFF" stroke="#CBD5E1"/>
+      <text x="14" y="18" class="pill-text">since 2012 · dev</text>
+
+      <rect x="154" y="0" width="186" height="28" rx="7" fill="#FFFFFF" stroke="#CBD5E1"/>
+      <text x="168" y="18" class="pill-text">TS · Go · Python · AI</text>
+
+      <rect x="352" y="0" width="194" height="28" rx="7" fill="#FFFFFF" stroke="#CBD5E1"/>
+      <text x="366" y="18" class="pill-text">Self-Hosted &amp; Agents</text>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="858" height="208" rx="14" stroke="#E2E8F0" stroke-width="1"/>
+</svg>
